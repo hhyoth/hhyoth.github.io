@@ -1,0 +1,1152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2345私人影院_沉浸式主题观影_私人定制包厢</title>
+<meta name="description" content="2345私人影院提供沉浸式主题观影包厢、激光投影与环绕音响、私人定制观影套餐，支持情侣、家庭与聚会包场，在线选厅预约，24小时营业。">
+<meta name="keywords" content="2345私人影院,私人影院,主题观影包厢,沉浸式观影,包场观影,私人影院预约">
+<meta property="og:title" content="2345私人影院_沉浸式主题观影_私人定制包厢">
+<meta property="og:description" content="2345私人影院提供沉浸式主题观影包厢、激光投影与环绕音响、私人定制观影套餐，支持情侣、家庭与聚会包场。">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-primary:#5b3df5;
+  --c-primary-dark:#4126c9;
+  --c-accent:#ff6b6b;
+  --c-gold:#f5b83d;
+  --c-ink:#14121f;
+  --c-ink-soft:#3a3752;
+  --c-body:#5d5a75;
+  --c-line:#e6e3f5;
+  --c-bg:#f7f6fd;
+  --c-card:#ffffff;
+  --radius:18px;
+  --shadow-sm:0 2px 10px rgba(31,22,80,.06);
+  --shadow-md:0 12px 32px rgba(31,22,80,.12);
+  --wrap:min(1200px,92vw);
+  --font:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);color:var(--c-body);background:var(--c-bg);
+  font-size:1rem;line-height:1.8;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{color:var(--c-ink);line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,5vw,3.1rem);letter-spacing:.5px}
+h2{font-size:clamp(1.45rem,3.2vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2.2vw,1.35rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.15em}
+.wrap{width:var(--wrap);margin:0 auto}
+.btn{
+  display:inline-block;padding:.78rem 1.6rem;border-radius:999px;border:none;
+  background:var(--c-primary);color:#fff;font-size:.96rem;font-weight:600;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  box-shadow:0 8px 20px rgba(91,61,245,.28);
+}
+.btn:hover{background:var(--c-primary-dark);transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--c-gold);outline-offset:3px}
+.btn-ghost{background:transparent;color:var(--c-primary-dark);border:1.5px solid var(--c-primary);box-shadow:none}
+.btn-ghost:hover{background:rgba(91,61,245,.08);color:var(--c-primary-dark)}
+.btn-sm{padding:.5rem 1.1rem;font-size:.85rem}
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--c-line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-size:1.18rem;font-weight:800;
+  color:var(--c-ink);letter-spacing:.5px;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--c-primary),#8a6bff 60%,var(--c-accent));
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .78rem;border-radius:10px;color:var(--c-ink-soft);
+  font-size:.94rem;font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(91,61,245,.09);color:var(--c-primary-dark);text-decoration:none}
+.nav-links a.active{color:var(--c-primary-dark);background:rgba(91,61,245,.1)}
+.nav-cta{display:flex;align-items:center;gap:.6rem}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--c-line);
+  background:#fff;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--c-ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--c-ink);transition:transform .2s ease;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(20,18,31,.88),rgba(65,38,201,.78)),
+             url("https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3.2rem,8vw,6rem) 0 clamp(2.6rem,6vw,4.5rem);position:relative}
+.hero h1{color:#fff;max-width:16em}
+.hero h1 em{font-style:normal;color:var(--c-gold)}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.14rem);max-width:44em;color:rgba(255,255,255,.88)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.4rem 0 1.8rem;padding:0;list-style:none}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .9rem;border-radius:999px;font-size:.85rem;color:#fff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;
+  margin-top:2.6rem;padding-top:1.8rem;border-top:1px solid rgba(255,255,255,.2);
+}
+.hero-stats strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--c-gold);line-height:1.2}
+.hero-stats span{font-size:.86rem;color:rgba(255,255,255,.8)}
+/* ===== 通用 section ===== */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head p{margin:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--c-primary);background:rgba(91,61,245,.1);padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow-sm);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:rgba(91,61,245,.35)}
+.card h3{margin-bottom:.5rem}
+.card p:last-child{margin-bottom:0}
+.card img{border-radius:14px;margin-bottom:1rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+.icon-badge{
+  width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.3rem;
+  background:linear-gradient(135deg,rgba(91,61,245,.14),rgba(255,107,107,.14));margin-bottom:1rem;
+}
+/* 影厅卡片 */
+.hall-card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.hall-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md)}
+.hall-card figure{margin:0;position:relative;overflow:hidden}
+.hall-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.hall-card:hover img{transform:scale(1.05)}
+.hall-badge{
+  position:absolute;top:.9rem;left:.9rem;background:rgba(20,18,31,.78);color:#fff;
+  font-size:.78rem;padding:.25rem .7rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.hall-body{padding:1.25rem 1.35rem 1.5rem;flex:1;display:flex;flex-direction:column}
+.hall-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0 1rem;padding:0;list-style:none}
+.hall-meta li{font-size:.8rem;color:var(--c-primary-dark);background:rgba(91,61,245,.09);padding:.2rem .65rem;border-radius:8px}
+.hall-price{font-size:1.15rem;font-weight:800;color:var(--c-accent);margin-bottom:.8rem}
+.hall-price small{font-size:.8rem;color:var(--c-body);font-weight:400}
+.hall-actions{display:flex;gap:.6rem;margin-top:auto;flex-wrap:wrap}
+/* 筛选条 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-soft);border-radius:999px;
+  padding:.45rem 1.05rem;font-size:.88rem;cursor:pointer;transition:all .18s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary-dark)}
+.chip:focus-visible{outline:3px solid var(--c-gold);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--c-primary);color:#fff;border-color:var(--c-primary);box-shadow:0 6px 16px rgba(91,61,245,.26)}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;max-width:340px}
+.search-box input{
+  flex:1;padding:.55rem .9rem;border-radius:12px;border:1px solid var(--c-line);
+  font-family:inherit;font-size:.9rem;color:var(--c-ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--c-primary);outline-offset:1px;border-color:transparent}
+.filter-note{font-size:.85rem;color:var(--c-body);margin:0 0 1.2rem}
+.empty-tip{
+  display:none;padding:1.6rem;text-align:center;border:1px dashed var(--c-line);
+  border-radius:var(--radius);background:#fff;color:var(--c-body);
+}
+.empty-tip.show{display:block}
+/* 服务流程 */
+.steps{counter-reset:step;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));list-style:none;padding:0;margin:0}
+.steps li{
+  background:var(--c-card);border-radius:var(--radius);border:1px solid var(--c-line);
+  padding:1.4rem 1.3rem;box-shadow:var(--shadow-sm);position:relative;transition:transform .2s ease,box-shadow .2s ease;
+}
+.steps li:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.steps li::before{
+  counter-increment:step;content:counter(step);display:grid;place-items:center;
+  width:36px;height:36px;border-radius:11px;background:var(--c-primary);color:#fff;
+  font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+}
+/* 套餐 */
+.pack-list{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.pack{
+  background:var(--c-card);border-radius:var(--radius);border:1px solid var(--c-line);
+  padding:1.6rem 1.4rem;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.pack:hover{transform:translateY(-5px);box-shadow:var(--shadow-md)}
+.pack.featured{border:2px solid var(--c-primary);position:relative}
+.pack.featured::after{
+  content:"人气之选";position:absolute;top:-13px;right:1.2rem;background:var(--c-accent);
+  color:#fff;font-size:.75rem;font-weight:700;padding:.18rem .8rem;border-radius:999px;
+}
+.pack h3{font-size:1.15rem}
+.pack .price{font-size:1.7rem;font-weight:800;color:var(--c-primary-dark);line-height:1.2;margin:.4rem 0 .9rem}
+.pack .price small{font-size:.82rem;color:var(--c-body);font-weight:400}
+.pack ul{margin:0 0 1.3rem;padding-left:1.1em;font-size:.92rem}
+.pack li{margin-bottom:.35rem}
+/* 评价 */
+.reviews{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.review{
+  background:var(--c-card);border-radius:var(--radius);border:1px solid var(--c-line);
+  padding:1.4rem;box-shadow:var(--shadow-sm);
+}
+.review-head{display:flex;align-items:center;gap:.75rem;margin-bottom:.8rem}
+.avatar{
+  width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#c9bcff,#8a6bff);
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem;flex:0 0 auto;
+}
+.review-head strong{display:block;color:var(--c-ink);font-size:.95rem}
+.review-head span{font-size:.8rem;color:var(--c-body)}
+.stars{color:var(--c-gold);letter-spacing:2px;font-size:.9rem}
+.review-actions{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.mini-btn{
+  font-family:inherit;border:1px solid var(--c-line);background:#fff;color:var(--c-ink-soft);
+  border-radius:999px;padding:.34rem .85rem;font-size:.82rem;cursor:pointer;transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--c-primary);color:var(--c-primary-dark)}
+.mini-btn:focus-visible{outline:3px solid var(--c-gold);outline-offset:2px}
+.mini-btn.liked{background:rgba(255,107,107,.12);border-color:var(--c-accent);color:#d93b3b}
+.mini-btn.saved{background:rgba(91,61,245,.1);border-color:var(--c-primary);color:var(--c-primary-dark)}
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+details.faq{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:14px;
+  padding:1.05rem 1.25rem;box-shadow:var(--shadow-sm);transition:border-color .2s ease;
+}
+details.faq[open]{border-color:rgba(91,61,245,.4)}
+details.faq summary{
+  cursor:pointer;font-weight:600;color:var(--c-ink);font-size:1rem;
+  display:flex;justify-content:space-between;gap:1rem;list-style:none;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--c-primary);font-weight:700;flex:0 0 auto}
+details.faq[open] summary::after{content:"－"}
+details.faq p{margin:.8rem 0 0;font-size:.94rem}
+/* 资讯 */
+.news-card{display:flex;flex-direction:column;gap:.5rem;background:var(--c-card);border-radius:var(--radius);border:1px solid var(--c-line);padding:1.4rem;box-shadow:var(--shadow-sm);transition:transform .2s ease,box-shadow .2s ease}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.news-date{font-size:.8rem;color:var(--c-primary-dark);font-weight:600;letter-spacing:.04em}
+.news-card h3{font-size:1.05rem;margin:0}
+/* 联系 */
+.contact-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.contact-card{background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow-sm)}
+.contact-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.55rem 1rem;font-size:.93rem}
+.contact-card dt{color:var(--c-ink);font-weight:600}
+.contact-card dd{margin:0}
+.cta-band{
+  background:linear-gradient(120deg,var(--c-primary-dark),var(--c-primary) 55%,#8a6bff);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin:0 0 .4rem}
+.cta-band p{color:rgba(255,255,255,.86);margin:0;max-width:38em}
+.cta-band .btn{background:#fff;color:var(--c-primary-dark);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.cta-band .btn:hover{background:#f2eeff}
+/* 页脚 */
+.site-footer{background:var(--c-ink);color:rgba(255,255,255,.72);padding:3rem 0 1.6rem;margin-top:1rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.14)}
+.footer-grid ul{list-style:none;padding:0;margin:0}
+.footer-grid li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:rgba(255,255,255,.74)}
+.site-footer a:hover{color:#fff}
+.footer-bottom{padding-top:1.3rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--c-ink);color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-md);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,18,31,.62);display:none;place-items:center;
+  z-index:220;padding:1.2rem;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;width:min(520px,100%);padding:1.8rem;box-shadow:var(--shadow-md);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.7rem}
+.modal p{font-size:.94rem}
+.modal-close{
+  margin-top:1.2rem;width:100%;background:var(--c-primary);color:#fff;border:none;border-radius:12px;
+  padding:.75rem;font-family:inherit;font-size:.95rem;font-weight:600;cursor:pointer;
+}
+.modal-close:hover{background:var(--c-primary-dark)}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.86rem;color:var(--c-ink);font-weight:600;margin-bottom:.3rem}
+.field input,.field select,.field textarea{
+  width:100%;padding:.6rem .8rem;border-radius:11px;border:1px solid var(--c-line);
+  font-family:inherit;font-size:.9rem;color:var(--c-ink);
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--c-primary);outline-offset:1px}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--c-primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-md);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--c-primary-dark);transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--c-gold);outline-offset:3px}
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .nav-links{gap:0}
+  .nav-links a{padding:.45rem .6rem;font-size:.9rem}
+  section{padding:clamp(2.4rem,5vw,3.4rem) 0}
+}
+@media (max-width:860px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--c-line);box-shadow:var(--shadow-md);
+    padding:.5rem .8rem 1rem;gap:.2rem;display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .9rem;font-size:.96rem;border-radius:12px}
+  .nav-cta .btn{display:none}
+  .hero-inner{padding-top:2.4rem}
+  .cta-band{border-radius:18px}
+}
+@media (max-width:560px){
+  :root{--wrap:92vw}
+  h1{font-size:1.85rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  .filter-bar{gap:.45rem}
+  .search-box{max-width:none;flex-basis:100%}
+  .chip{padding:.4rem .85rem;font-size:.84rem}
+  .card,.hall-body,.pack,.review,.news-card,.contact-card{padding:1.15rem}
+  .cta-band{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="2345私人影院 首页">
+      <span class="logo-mark" aria-hidden="true">2345</span>
+      <span>2345私人影院</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#halls">主题影厅</a></li>
+        <li><a href="#experience">观影体验</a></li>
+        <li><a href="#packages">定制套餐</a></li>
+        <li><a href="#flow">预约流程</a></li>
+        <li><a href="#reviews">读者评价</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">到店信息</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-sm" href="#halls">在线选厅</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <p class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff">沉浸式主题观影 · 私人定制场次</p>
+      <h1 id="heroTitle">2345私人影院，把<em>专属银幕</em>留给你和想陪的人</h1>
+      <p class="hero-lead">
+        2345私人影院是一家以主题包厢为核心的沉浸式观影空间。我们提供小规模私密影厅、激光投影与多声道环绕音响，支持情侣观影、家庭陪伴、朋友聚会与生日惊喜等多场景定制。影片库覆盖院线新片、经典修复与国漫动画，全程可按场次预约选厅，让每一场电影都成为属于你们的小型首映礼。
+      </p>
+      <ul class="hero-tags">
+        <li>4K 激光投影</li>
+        <li>7.1.2 环绕声</li>
+        <li>主题包厢定制</li>
+        <li>24 小时预约</li>
+        <li>可自带影片清单</li>
+      </ul>
+      <div class="hero-actions">
+        <a class="btn" href="#halls">查看主题影厅</a>
+        <a class="btn btn-ghost" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)" href="#packages">了解定制套餐</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>18 间</strong><span>主题影厅与包厢</span></div>
+        <div><strong>2600+</strong><span>可点播影片资源</span></div>
+        <div><strong>2-12 人</strong><span>单场观影人数</span></div>
+        <div><strong>4.9 / 5</strong><span>近三月顾客评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主题影厅 -->
+  <section id="halls" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">主题影厅</span>
+        <h2 id="hallsTitle">按场景挑一间，2345私人影院每一厅都有性格</h2>
+        <p>从两个人窝在沙发里看旧片，到十二人的亲子包场，影厅按人数、画幅和氛围做了细分。你可以先用标签筛选，再按预算和时段决定，所有影厅均支持在线锁定。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部影厅</button>
+        <button class="chip" data-filter="couple" aria-pressed="false">情侣双人</button>
+        <button class="chip" data-filter="family" aria-pressed="false">亲子家庭</button>
+        <button class="chip" data-filter="party" aria-pressed="false">朋友聚会</button>
+        <div class="search-box">
+          <label class="sr-only" for="hallSearch" style="position:absolute;left:-9999px">搜索影厅</label>
+          <input id="hallSearch" type="search" placeholder="搜索影厅，如：星空 / 亲子" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示 6 间影厅</p>
+
+      <div class="grid grid-3" id="hallGrid">
+        <article class="hall-card" data-tags="couple">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="2345私人影院星空顶双人情侣影厅，沙发与柔光氛围">
+            <span class="hall-badge">2 人厅</span>
+          </figure>
+          <div class="hall-body">
+            <h3>星空顶双人厅</h3>
+            <ul class="hall-meta"><li>120 英寸</li><li>激光投影</li><li>可躺沙发</li></ul>
+            <p>顶部铺设可控星光顶，观影中随时调暗。适合第一次来 2345私人影院的情侣，散场后可在走廊拍一组银幕前的剪影。</p>
+            <p class="hall-price">¥168 <small>/ 2 小时</small></p>
+            <div class="hall-actions">
+              <button class="btn btn-sm" data-book="星空顶双人厅">预约此厅</button>
+              <button class="mini-btn js-save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="hall-card" data-tags="family">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="2345私人影院亲子家庭影厅，宽幅银幕与儿童坐垫区">
+            <span class="hall-badge">4-6 人厅</span>
+          </figure>
+          <div class="hall-body">
+            <h3>森林亲子厅</h3>
+            <ul class="hall-meta"><li>150 英寸</li><li>低蓝光模式</li><li>软包台阶</li></ul>
+            <p>墙面采用木质吸音板，地面有可坐地垫。家长可以调低亮度观看国漫与自然纪录片，孩子中途休息也不影响画面。</p>
+            <p class="hall-price">¥268 <small>/ 2 小时</small></p>
+            <div class="hall-actions">
+              <button class="btn btn-sm" data-book="森林亲子厅">预约此厅</button>
+              <button class="mini-btn js-save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="hall-card" data-tags="couple">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="2345私人影院复古胶片双人包厢，暖色灯带与皮质座椅">
+            <span class="hall-badge">2 人厅</span>
+          </figure>
+          <div class="hall-body">
+            <h3>胶片复古包厢</h3>
+            <ul class="hall-meta"><li>100 英寸</li><li>暖调灯带</li><li>黑胶原声</li></ul>
+            <p>以老式影院座椅与放映机陈设还原年代感，适合重温文艺片与经典对白。2345私人影院为该厅配置独立音响，可切换原声或纯氛围模式。</p>
+            <p class="hall-price">¥158 <small>/ 2 小时</small></p>
+            <div class="hall-actions">
+              <button class="btn btn-sm" data-book="胶片复古包厢">预约此厅</button>
+              <button class="mini-btn js-save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="hall-card" data-tags="party">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?auto=format&fit=crop&w=800&q=70" alt="2345私人影院聚会厅，环形排座与中央小舞台">
+            <span class="hall-badge">8-12 人厅</span>
+          </figure>
+          <div class="hall-body">
+            <h3>环幕聚会厅</h3>
+            <ul class="hall-meta"><li>200 英寸</li><li>7.1.2 声场</li><li>可挂投影祝福</li></ul>
+            <p>支持主机游戏切换与生日祝福投屏，是朋友局与小型团建的高频选择。2345私人影院的聚会厅可按小时加时，聊到夜深也不被打断。</p>
+            <p class="hall-price">¥488 <small>/ 2 小时</small></p>
+            <div class="hall-actions">
+              <button class="btn btn-sm" data-book="环幕聚会厅">预约此厅</button>
+              <button class="mini-btn js-save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="hall-card" data-tags="family party">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="2345私人影院阶梯式观影厅，多排坐席面向大银幕">
+            <span class="hall-badge">6-8 人厅</span>
+          </figure>
+          <div class="hall-body">
+            <h3>阶梯微影院</h3>
+            <ul class="hall-meta"><li>180 英寸</li><li>阶梯观影</li><li>独立控温</li></ul>
+            <p>两排阶梯坐席保证后排视线不被遮挡，适合两家同行或周末观影小聚。厅内温度分区可调，长时间观影也不会闷。</p>
+            <p class="hall-price">¥358 <small>/ 2 小时</small></p>
+            <div class="hall-actions">
+              <button class="btn btn-sm" data-book="阶梯微影院">预约此厅</button>
+              <button class="mini-btn js-save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="hall-card" data-tags="party">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="2345私人影院午夜主题包厢，暗紫色氛围灯与双人沙发">
+            <span class="hall-badge">4 人厅</span>
+          </figure>
+          <div class="hall-body">
+            <h3>午夜主题包厢</h3>
+            <ul class="hall-meta"><li>140 英寸</li><li>隔音加厚</li><li>夜场延时</li></ul>
+            <p>面向夜猫子与通宵局设计，加厚隔音墙让音量可以放开。作为 2345私人影院的夜场主力，该厅在周末常于前一日约满。</p>
+            <p class="hall-price">¥298 <small>/ 2 小时</small></p>
+            <div class="hall-actions">
+              <button class="btn btn-sm" data-book="午夜主题包厢">预约此厅</button>
+              <button class="mini-btn js-save">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的影厅，试试更换关键词或查看全部影厅。</div>
+    </div>
+  </section>
+
+  <!-- 观影体验 -->
+  <section id="experience" aria-labelledby="expTitle" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观影体验</span>
+        <h2 id="expTitle">音画、座椅与私密性，2345私人影院的三重基本功</h2>
+        <p>私人影院的差别不只在“有没有包间”，还在银幕是否正、声音是否准、隔音是否稳。我们把这三件事拆成可感知的细节，方便你在到店前就心里有数。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🔆</div>
+          <h3>画质：激光光源与校色</h3>
+          <p>全部影厅采用激光投影，开场前完成亮度与色温校准，暗场细节不糊成一片。2345私人影院每季度对所有镜头做一次清洁与对焦检查，避免画面边缘发虚。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🔈</div>
+          <h3>声音：环绕声与低音落地</h3>
+          <p>中大型厅配置多声道环绕与低音炮，小厅以近场音箱保证人声清晰。观影前可按影片类型切换影院模式、人声增强或夜场降噪模式，不打扰邻居也听得清对白。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🛋</div>
+          <h3>座椅：可躺与可拆</h3>
+          <p>双人厅选用可调节躺椅，家庭厅提供软包地垫和儿童垫。所有坐垫每周清洗、每场整理，2345私人影院在厅内备有一次性坐垫套，可向前台索取。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🎬</div>
+          <h3>片库：院线、修复与国漫</h3>
+          <p>影片资源超过 2600 部，包含近年新片、经典修复、纪录片与国产动画。顾客可提前提交片单，前台会在开场前确认版本与字幕，避免临时找不到片源。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🔒</div>
+          <h3>私密：独立门禁与隔音</h3>
+          <p>每间厅独立入场，动线不与其他顾客交叉。门体采用双层隔音结构，走廊不设公共音响。2345私人影院的包厢门牌只显示厅号，不显示影片名，保护你们的观影内容。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🍿</div>
+          <h3>小食：现制与轻负担</h3>
+          <p>爆米花现爆、饮品低糖可选，另备无糖茶饮与轻食拼盘。所有食物均为当班现制，可在预约时备注忌口，前台会提前备好。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 定制套餐 -->
+  <section id="packages" aria-labelledby="packTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">定制套餐</span>
+        <h2 id="packTitle">按人数和场合组合，2345私人影院把套餐做得更省心</h2>
+        <p>套餐价格已含包厢时长、投影与音响使用、基础小食。若需要加时、换片或布置，可在预约备注中说明，我们会按实际调整并提前确认。</p>
+      </div>
+      <div class="pack-list">
+        <article class="pack">
+          <h3>轻享双人场</h3>
+          <p class="price">¥168 <small>起 / 2 小时</small></p>
+          <ul>
+            <li>双人可躺沙发 · 100-120 英寸银幕</li>
+            <li>现爆爆米花 1 份 + 饮品 2 杯</li>
+            <li>影片库自助点播，可备注片单</li>
+            <li>适合初次体验 2345私人影院的两位观众</li>
+          </ul>
+          <button class="btn btn-sm" data-book="轻享双人场">咨询该套餐</button>
+        </article>
+        <article class="pack featured">
+          <h3>沉浸四人生日场</h3>
+          <p class="price">¥328 <small>起 / 2.5 小时</small></p>
+          <ul>
+            <li>四人包厢 · 130 英寸以上银幕</li>
+            <li>生日祝福投屏 + 桌面布置</li>
+            <li>小食拼盘 1 份 + 无限续杯软饮</li>
+            <li>可指定影片开场时刻，方便插入惊喜</li>
+          </ul>
+          <button class="btn btn-sm" data-book="沉浸四人生日场">咨询该套餐</button>
+        </article>
+        <article class="pack">
+          <h3>亲子周末场</h3>
+          <p class="price">¥268 <small>起 / 2 小时</small></p>
+          <ul>
+            <li>4-6 人家庭厅 · 低蓝光画面模式</li>
+            <li>儿童坐垫与软包台阶安全提示</li>
+            <li>热饮 2 杯 + 无糖茶饮 2 杯</li>
+            <li>可点播国漫与自然纪录片专题</li>
+          </ul>
+          <button class="btn btn-sm" data-book="亲子周末场">咨询该套餐</button>
+        </article>
+        <article class="pack">
+          <h3>包场团建场</h3>
+          <p class="price">¥488 <small>起 / 2 小时</small></p>
+          <ul>
+            <li>8-12 人环幕厅 · 支持切屏与游戏</li>
+            <li>可加时，夜间场延时至次日凌晨</li>
+            <li>拼盘 2 份 + 饮品多选</li>
+            <li>免费提供临时投屏与话筒</li>
+          </ul>
+          <button class="btn btn-sm" data-book="包场团建场">咨询该套餐</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 预约流程 -->
+  <section id="flow" aria-labelledby="flowTitle" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">预约流程</span>
+        <h2 id="flowTitle">四步完成预约，到店只需报手机号</h2>
+        <p>2345私人影院的预约不绕弯子：选厅、定片、确认、到店。若临时改期，开场前 2 小时仍可调整，费用按实际时段重算。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>选厅与时段</h3>
+          <p>按人数与场合筛选主题影厅，选择日期与开始时间。周末晚间热门时段建议提前一至两日锁定。</p>
+        </li>
+        <li>
+          <h3>提交片单</h3>
+          <p>可直接从影片库选择，也可提交片名、年份与字幕偏好。我们在开场前核对版本，确保放映顺利。</p>
+        </li>
+        <li>
+          <h3>确认与到场</h3>
+          <p>预约信息会以短信确认，到店报手机号即可入场。如需布置，请提前告知预留时间。</p>
+        </li>
+        <li>
+          <h3>观影与加时</h3>
+          <p>开场后如需加时，向厅内对讲或前台申请，按实际超出时长计费，不影响下一场即可顺延。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 评价 -->
+  <section id="reviews" aria-labelledby="revTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">顾客评价</span>
+        <h2 id="revTitle">真实场次里的细节，决定了回头率</h2>
+        <p>以下评价来自近三个月的到店顾客，可在下方点赞或收藏感兴趣的内容，我们会在每周例会上查看反馈。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <strong>林先生</strong>
+              <span>星空顶双人厅 · 12 月 1 日</span>
+            </div>
+          </div>
+          <p class="stars" aria-label="五星评价">★★★★★</p>
+          <p>第一次来 2345私人影院，进门时还担心小厅会不会声音单薄，结果对白很清楚。星光顶关掉以后基本全黑，氛围到位，散场还送了热茶。</p>
+          <div class="review-actions">
+            <button class="mini-btn js-like" data-count="0">点赞 <span class="js-count">0</span></button>
+            <button class="mini-btn js-save">收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <strong>周女士</strong>
+              <span>森林亲子厅 · 11 月 28 日</span>
+            </div>
+          </div>
+          <p class="stars" aria-label="五星评价">★★★★★</p>
+          <p>带孩子看动画，地面地垫和低蓝光模式都很实用。孩子中途跑去洗手间也不用担心挡到别人，座位间距安排得很舒服。</p>
+          <div class="review-actions">
+            <button class="mini-btn js-like" data-count="0">点赞 <span class="js-count">0</span></button>
+            <button class="mini-btn js-save">收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <strong>陈同学</strong>
+              <span>环幕聚会厅 · 11 月 24 日</span>
+            </div>
+          </div>
+          <p class="stars" aria-label="四星评价">★★★★☆</p>
+          <p>朋友过生日包了 2345私人影院的聚会厅，投屏祝福效果不错，中间还能切到游戏。唯一建议是再加一个杯架区域，饮料多了有点放不下。</p>
+          <div class="review-actions">
+            <button class="mini-btn js-like" data-count="0">点赞 <span class="js-count">0</span></button>
+            <button class="mini-btn js-save">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影厅动态</span>
+        <h2 id="newsTitle">2345私人影院近期的片单与合作动向</h2>
+        <p>我们把设备维护、片源更新与主题布置进度定期同步在这里，方便常客安排行程。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="news-card">
+          <span class="news-date">2026 年 12 月 2 日</span>
+          <h3>冬季片单更新：修复版经典新增 24 部</h3>
+          <p>本次更新覆盖文艺片与科幻经典，含多部 4K 修复版本。2345私人影院将同步调整字幕选项，并更新影片库索引，方便快速检索。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 年 11 月 26 日</span>
+          <h3>聚会厅音响升级完成，声场重新校准</h3>
+          <p>环幕聚会厅更换了两只低音单元，并在场地内做了新一轮声学测量。校准后的低频更干净，爆米花场景不再发闷。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 年 11 月 18 日</span>
+          <h3>午夜主题包厢隔音改造，夜间场体验提升</h3>
+          <p>针对夜场顾客反馈，午夜主题包厢加装了隔音棉并替换门封。改造完成后，相邻影厅之间的串音明显减少。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 年 11 月 9 日</span>
+          <h3>亲子厅新增儿童安全提示与软包台阶</h3>
+          <p>森林亲子厅按儿童身高重排了台阶高度，并增加软包护角。家长可在预约时备注儿童人数，前台会提前准备坐垫。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 年 10 月 30 日</span>
+          <h3>2345私人影院推出团体预约专线</h3>
+          <p>十人以上包场可走专线登记，我们会在两小时内回复可选时段与套餐报价，并保留厅位至确认当日。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 年 10 月 20 日</span>
+          <h3>秋季设备保养完成，投影亮度逐厅检测</h3>
+          <p>全部十八间影厅完成镜头清洁与亮度检测，个别厅更换了灯泡模块。检测报告已在前台留档，可现场查阅。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">到店前最常被问到的 6 个问题</h2>
+        <p>关于预约、影片、儿童与加时的规则都写在下面，点击问题即可展开。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>如何预约 2345私人影院的包厢？</summary>
+          <p>选择主题影厅并点击预约按钮，填写日期、时段、人数与片单偏好后提交，我们会以短信确认。也可以直接致电前台，由工作人员代为锁定厅位。</p>
+        </details>
+        <details class="faq">
+          <summary>可以自带影片或使用自己的设备吗？</summary>
+          <p>可以。请携带合规片源或移动硬盘，开场前由工作人员协助接入并检查格式。播放设备与线材由店内提供，无需自带投影仪或音响。</p>
+        </details>
+        <details class="faq">
+          <summary>儿童与宠物可以入场吗？</summary>
+          <p>亲子厅欢迎儿童入场，建议家长选择低蓝光模式并留意台阶区域。宠物目前仅限小型犬与猫，需全程使用宠物包或牵引，并提前在备注中说明。</p>
+        </details>
+        <details class="faq">
+          <summary>场次时长不够，能否加时？</summary>
+          <p>可以。厅内对讲或前台可申请加时，按超出时长计费。若下一场已被预约，我们会尽量协助调整到其他空闲影厅，费用另行确认。</p>
+        </details>
+        <details class="faq">
+          <summary>可以自带食物和饮料吗？</summary>
+          <p>允许自带包装完好的零食与密封饮品，请勿携带需现场加热或气味较重的食物。店内同时提供现制爆米花、轻食与低糖饮品。</p>
+        </details>
+        <details class="faq">
+          <summary>如何退改预约？</summary>
+          <p>开场前两小时可免费改期或取消，临时取消会产生少量调度成本，具体以确认短信中的说明为准。改期后按新时段价格重新核算。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" aria-labelledby="contactTitle" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">到店信息</span>
+        <h2 id="contactTitle">找到我们，或者先把问题告诉我们</h2>
+        <p>门店位于城市商圈步行可达的街区，周边有公共停车场与夜间公交。团体包场与生日布置建议提前一天沟通。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>门店信息</h3>
+          <dl>
+            <dt>营业时间</dt><dd>每日 10:00 - 次日 02:00，夜场需预约</dd>
+            <dt>地址</dt><dd>星河路 2345 号 5 层（2345私人影院）</dd>
+            <dt>团体专线</dt><dd>400-2345-000</dd>
+            <dt>预约方式</dt><dd>页面预约、电话预约、到店即时排厅</dd>
+            <dt>交通</dt><dd>地铁 3 号线步行 6 分钟，商场负一层停车场</dd>
+          </dl>
+        </div>
+        <div class="contact-card">
+          <h3>快捷操作</h3>
+          <p>想先看影厅，可以直接跳到主题影厅；想了解价格，可查看定制套餐。复制本页链接分享给同行的人，也能一起挑厅。</p>
+          <p style="display:flex;gap:.6rem;flex-wrap:wrap">
+            <button class="btn btn-sm" id="copyLink">复制本页链接</button>
+            <button class="btn btn-sm btn-ghost" id="openFeedback">反馈与建议</button>
+          </p>
+        </div>
+      </div>
+      <div class="cta-band" style="margin-top:2rem">
+        <div>
+          <h2>带着你的片单，来 2345私人影院坐两小时</h2>
+          <p>选一间影厅，调一次灯光，让银幕只属于你们。热门时段建议提前预约，我们会在确认后为你保留厅位。</p>
+        </div>
+        <button class="btn" id="quickBook">立即预约</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>2345私人影院</h4>
+        <p>以主题包厢为核心的沉浸式观影空间，提供激光投影、环绕音响与私人定制场次，服务情侣、家庭与聚会人群。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#halls">主题影厅</a></li>
+          <li><a href="#experience">观影体验</a></li>
+          <li><a href="#packages">定制套餐</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>预约指引</h4>
+        <ul>
+          <li><a href="#flow">四步预约流程</a></li>
+          <li><a href="#reviews">顾客评价</a></li>
+          <li><a href="#news">影厅动态</a></li>
+          <li><a href="#contact">到店信息</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li>团体专线：400-2345-000</li>
+          <li>营业时间：10:00 - 次日 02:00</li>
+          <li>地址：星河路 2345 号 5 层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 2345私人影院 · 沉浸式主题观影空间</span>
+      <span>关键词：2345私人影院、主题观影包厢、私人影院预约</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "2345私人影院",
+  "description": "2345私人影院提供沉浸式主题观影包厢、激光投影与环绕音响、私人定制观影套餐，支持情侣、家庭与聚会包场。",
+  "url": "https://www.example.com/",
+  "telephone": "400-2345-000",
+  "priceRange": "¥158 - ¥488",
+  "openingHours": "Mo-Su 10:00-02:00",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "星河路 2345 号 5 层",
+    "addressCountry": "CN"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "1280"
+  },
+  "makesOffer": [
+    {"@type": "Offer", "name": "轻享双人场", "price": "168", "priceCurrency": "CNY"},
+    {"@type": "Offer", "name": "沉浸四人生日场", "price": "328", "priceCurrency": "CNY"},
+    {"@type": "Offer", "name": "亲子周末场", "price": "268", "priceCurrency": "CNY"},
+    {"@type": "Offer", "name": "包场团建场", "price": "488", "priceCurrency": "CNY"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "如何预约 2345私人影院的包厢？", "acceptedAnswer": {"@type": "Answer", "text": "选择主题影厅并点击预约按钮，填写日期、时段、人数与片单偏好后提交，我们会以短信确认。"}},
+    {"@type": "Question", "name": "可以自带影片或使用自己的设备吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以携带合规片源或移动硬盘，开场前由工作人员协助接入并检查格式。"}},
+    {"@type": "Question", "name": "场次时长不够，能否加时？", "acceptedAnswer": {"@type": "Answer", "text": "可以，厅内对讲或前台可申请加时，按超出时长计费。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          links.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 影厅筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#hallGrid .hall-card'));
+  var searchInput = document.getElementById('hallSearch');
+  var filterNote = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var text = card.textContent.toLowerCase();
+      var matchText = !q || text.indexOf(q) !== -1;
+      var ok = matchTag && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterNote.textContent = q
+      ? ('搜索“' + searchInput.value.trim() + '”后展示 ' + shown + ' 间影厅')
+      : ('当前展示 ' + shown + ' 间影厅');
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  applyFilter();
+
+  /* 收藏状态切换 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.js-save');
+    if(btn){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏 ★' : '收藏';
+      toast(saved ? '已加入收藏，可在个人清单中查看' : '已取消收藏');
+    }
+  });
+
+  /* 点赞数字变化 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.js-like');
+    if(!btn) return;
+    var countEl = btn.querySelector('.js-count');
+    var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+    var liked = btn.classList.toggle('liked');
+    var next = liked ? base + 1 : base;
+    btn.setAttribute('data-count', next);
+    countEl.textContent = next;
+    toast(liked ? '感谢你的认可，已记录点赞' : '已取消点赞');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ toast('本页链接已复制，可以分享给同行的人'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          legacyCopy(url); done();
+        });
+      } else {
+        legacyCopy(url); done();
+      }
+    });
+  }
+  function legacyCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* 弹窗：预约 / 反馈 */
+  var modalMask = document.getElementById('modalMask');
+  var modalBox = document.getElementById('modalBox');
+
+  function openModal(html){
+    modalBox.innerHTML = html;
+    modalMask.classList.add('show');
+    var close = modalBox.querySelector('[data-close]');
+    if(close){ close.focus(); }
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    modalBox.innerHTML = '';
+  }
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){ closeModal(); }
+  });
+
+  function bookModal(hallName){
+    var options = ['星空顶双人厅','森林亲子厅','胶片复古包厢','环幕聚会厅','阶梯微影院','午夜主题包厢'];
+    var opts = options.map(function(o){
+      return '<option' + (o === hallName ? ' selected' : '') + '>' + o + '</option>';
+    }).join('');
+    openModal(
+      '<h3 id="modalTitle">预约影厅</h3>' +
+      '<p>请填写预约信息，我们会在 30 分钟内通过短信与你确认。</p>' +
+      '<form id="bookForm">' +
+        '<div class="field"><label for="bHall">影厅</label><select id="bHall">' + opts + '</select></div>' +
+        '<div class="field"><label for="bDate">日期</label><input id="bDate" type="date" value="2026-12-03"></div>' +
+        '<div class="field"><label for="bTime">开始时间</label><input id="bTime" type="time" value="19:30"></div>' +
+        '<div class="field"><label for="bPeople">人数</label><input id="bPeople" type="number" min="1" max="12" value="2"></div>' +
+        '<div class="field"><label for="bFilm">想看的影片（可选）</label><input id="bFilm" type="text" placeholder="例如：修复版经典 / 国漫动画"></div>' +
+        '<button class="modal-close" type="submit">提交预约信息</button>' +
+      '</form>'
+    );
+    document.getElementById('bookForm').addEventListener('submit', function(ev){
+      ev.preventDefault();
+      var hall = document.getElementById('bHall').value;
+      closeModal();
+      toast('已收到“' + hall + '”的预约申请，我们将尽快确认');
+    });
+  }
+
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-book]');
+    if(b){ bookModal(b.getAttribute('data-book')); }
+  });
+  var quickBook = document.getElementById('quickBook');
+  if(quickBook){ quickBook.addEventListener('click', function(){ bookModal('星空顶双人厅'); }); }
+
+  var openFeedback = document.getElementById('openFeedback');
+  if(openFeedback){
+    openFeedback.addEventListener('click', function(){
+      openModal(
+        '<h3 id="modalTitle">反馈与建议</h3>' +
+        '<p>无论是音画、座椅、餐饮还是服务细节，都欢迎告诉我们，我们会在每周例会上逐条查看。</p>' +
+        '<form id="fbForm">' +
+          '<div class="field"><label for="fbType">反馈类型</label>' +
+            '<select id="fbType"><option>影厅设备</option><option>服务流程</option><option>餐饮小食</option><option>其他建议</option></select></div>' +
+          '<div class="field"><label for="fbText">具体内容</label>' +
+            '<textarea id="fbText" rows="4" placeholder="请描述你遇到的问题或建议"></textarea></div>' +
+          '<button class="modal-close" type="submit">提交反馈</button>' +
+        '</form>' +
+        '<p style="margin-top:.9rem"><button class="mini-btn" data-close>关闭</button></p>'
+      );
+      document.getElementById('fbForm').addEventListener('submit', function(ev){
+        ev.preventDefault();
+        var txt = document.getElementById('fbText').value.trim();
+        closeModal();
+        toast(txt ? '反馈已提交，感谢你帮助 2345私人影院改进' : '请先填写具体内容，再提交反馈');
+      });
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
